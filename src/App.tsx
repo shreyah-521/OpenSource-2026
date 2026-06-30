@@ -30,11 +30,19 @@ const scrollToSection = (sectionDataAttribute:string) => {
 };
 
 function App({moveToSection}:{moveToSection:string}) {
-  useEffect(()=>{
-    window.onload = () => {
+  useEffect(() => {
+    const handleScroll = () => {
       scrollToSection(moveToSection);
+    };
+
+    if (document.readyState === 'loading') {
+      window.addEventListener('load', handleScroll);
+      return () => window.removeEventListener('load', handleScroll);
     }
-  },[])
+
+    handleScroll();
+  }, [moveToSection]);
+
   return (
     <>
       <Navbar />
