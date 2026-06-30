@@ -12,7 +12,7 @@ type ExecutivesType = {
 const SinglePerson = ({exec}:{exec: ExecutivesType}) => {   
   return (
     <div className="person">
-        <img src={`/assets/${exec.img}`} alt={exec.name}/>
+        <img src={`/${exec.img}`} alt={exec.name}/>
         <div className="shoulder">
         <p className="name">{exec.name}</p>
         <p className="position">{exec.post}</p>
