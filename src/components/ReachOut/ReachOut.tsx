@@ -42,10 +42,12 @@ export default function ReachOut() {
                   <fieldset>
                     <input
                       name="number"
-                      type="text"
+                      type="tel"
                       className="form-control"
                       id="number"
                       placeholder="Phone Number"
+                      pattern="[0-9()+\- ]{7,20}"
+                      maxLength={20}
                       required
                     />
                   </fieldset>
