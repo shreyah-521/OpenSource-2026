@@ -1,7 +1,7 @@
 import './MainBanner.css'
 import introVideo from '../../assets/images/pdsc_intro.mp4'
 
-const scrollToSection = (sectionDataAttribute:string) => {
+const scrollToSection = (sectionDataAttribute: string) => {
   const element = document.querySelector(`[data-section="${sectionDataAttribute}"]`);
   if (element) {
     element.scrollIntoView({ behavior: 'smooth' });
@@ -9,8 +9,8 @@ const scrollToSection = (sectionDataAttribute:string) => {
 };
 
 export default function MainBanner() {
-    return (
-         <section className="section main-banner" id="top" data-section="section1">
+  return (
+    <section className="section main-banner" id="top" data-section="section1">
       <video autoPlay muted loop id="bg-video">
         <source src={introVideo} type="video/mp4" />
       </video>
@@ -22,12 +22,12 @@ export default function MainBanner() {
           </h2>
           <div className="main-button">
             <div className="scroll-to-section">
-              <a style={{color:'white',cursor:'pointer'}} onClick={()=>scrollToSection('section2')}>Discover more</a>
-              <a style={{color:'white',cursor:'pointer'}} onClick={()=>scrollToSection('section3')}>Aplly Now</a>
+              <a style={{ color: 'white', cursor: 'pointer' }} onClick={() => scrollToSection('section2')}>Discover more</a>
+              <a style={{ color: 'white', cursor: 'pointer' }} onClick={() => scrollToSection('section3')}>Apply Now</a>
             </div>
           </div>
         </div>
       </div>
     </section>
-    )
+  )
 }

@@ -22,14 +22,14 @@ import ReachOut from './components/ReachOut/ReachOut'
 import Footer from './components/Footer/Footer'
 import { useEffect } from 'react'
 
-const scrollToSection = (sectionDataAttribute:string) => {
+const scrollToSection = (sectionDataAttribute: string) => {
   const element = document.querySelector(`[data-section="${sectionDataAttribute}"]`);
   if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
+    element.scrollIntoView({ behavior: 'smooth' });
   }
 };
 
-function App({moveToSection}:{moveToSection:string}) {
+function App({ moveToSection }: { moveToSection: string }) {
   useEffect(() => {
     const handleScroll = () => {
       scrollToSection(moveToSection);
@@ -50,7 +50,7 @@ function App({moveToSection}:{moveToSection:string}) {
       <Features />
       <JoinUs />
       <EventsComponent />
-      <PastPartners /> 
+      <PastPartners />
       <GeneralMembersForm />
       <PastBootcamps />
       <ReachOut />

@@ -2,25 +2,25 @@ import './Executives.css'
 import ExecutivesData from '../../assets/data/executives.json'
 
 type ExecutivesType = {
-    img: string,
-    name: string,
-    post: string,
-    department: string,
-    batch: string
+  img: string,
+  name: string,
+  post: string,
+  department: string,
+  batch: string
 }
 
-const SinglePerson = ({exec}:{exec: ExecutivesType}) => {   
+const SinglePerson = ({ exec }: { exec: ExecutivesType }) => {
   return (
     <div className="person">
-        <img src={`/${exec.img}`} alt={exec.name}/>
-        <div className="shoulder">
+      <img src={`/${exec.img}`} alt={exec.name} />
+      <div className="shoulder">
         <p className="name">{exec.name}</p>
         <p className="position">{exec.post}</p>
         <hr className="hr-two" />
         <p>Bachelors in {exec.department}</p>
         <p>Pulchowk Campus</p>
         <p>Batch {exec.batch}</p>
-        </div>
+      </div>
     </div>
   );
 };
@@ -42,12 +42,12 @@ const renderExecutives = (executives: ExecutivesType[]) => {
 };
 
 export default function Executives() {
-    return (
-        <div className="content3" data-section='team'>
-              <p className="heading">The Executive Team</p>
-                {
-                    renderExecutives(ExecutivesData)
-              }
-        </div>
-    )
+  return (
+    <div className="content3" data-section='team'>
+      <p className="heading">The Executive Team</p>
+      {
+        renderExecutives(ExecutivesData)
+      }
+    </div>
+  )
 }

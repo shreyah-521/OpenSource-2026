@@ -2,8 +2,8 @@ import './ReachOut.css'
 import Executives from '../../sub_components/Executives/Executives'
 
 export default function ReachOut() {
-    return (
-        <section className="section contact" data-section="section6">
+  return (
+    <section className="section contact" data-section="section6">
       <div className="container">
         <div className="row">
           <div className="col-md-12">
@@ -93,13 +93,13 @@ export default function ReachOut() {
                 width="100%"
                 height="422px"
                 frameBorder="0"
-                style= {{border: "0"}}
+                style={{ border: "0" }}
                 allowFullScreen
               ></iframe>
             </div>
           </div>
           <div
-            style= {{textAlign: "center"}}
+            style={{ textAlign: "center" }}
             id="direct_contact_section"
             className="col-md-12 col-lg-12 col-sm-12 col-xs-12"
           >
@@ -109,5 +109,5 @@ export default function ReachOut() {
         </div>
       </div>
     </section>
-    )
+  )
 }
